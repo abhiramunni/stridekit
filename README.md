@@ -39,3 +39,8 @@ Fraunces + Inter, inline SVG/CSS only. QA: 52/52 headless jsdom assertions,
 `node --check` clean, zero uncaught JS errors.
 
 Estimates only — not coaching or medical advice.
+
+## Accessibility
+Focus rings, labelled inputs, reduced-motion support and a print stylesheet are built in.
+
+
