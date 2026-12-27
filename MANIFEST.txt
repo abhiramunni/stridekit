@@ -1,0 +1,7 @@
+StrideKit manifest
+index.html — the whole app
+stridekit-hero.webp — sunrise track photo (AI-generated)
+stridekit-flatlay.webp — race-morning flat-lay (AI-generated)
+favicon.svg, 404.html, robots.txt, sitemap.xml
+README.md and topic guides (*.md)
+qa-test.js — 52-assertion jsdom QA suite
